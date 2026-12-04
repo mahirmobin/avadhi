@@ -9,9 +9,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.315Z"
+    "lastChecked": "2026-12-04T16:09:51.420Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -23,9 +23,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.400Z"
+    "lastChecked": "2026-12-04T16:09:52.500Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -37,9 +37,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.485Z"
+    "lastChecked": "2026-12-04T16:09:53.624Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -51,9 +51,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.569Z"
+    "lastChecked": "2026-12-04T16:09:54.595Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -65,9 +65,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.653Z"
+    "lastChecked": "2026-12-04T16:09:55.539Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -79,9 +79,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.738Z"
+    "lastChecked": "2026-12-04T16:09:56.455Z"
   },
   "EKM": {
     "name": "Ernakulam",
@@ -93,9 +93,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.823Z"
+    "lastChecked": "2026-12-04T16:09:57.455Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -107,9 +107,9 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.990Z"
+    "lastChecked": "2026-12-04T16:09:59.402Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -121,23 +121,23 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:20.157Z"
+    "lastChecked": "2026-12-04T16:10:01.458Z"
   },
   "WYD": {
     "name": "Wayanad",
     "handle": "@wayanadcollector",
-    "isHoliday": false,
-    "announcementText": "Normal working day",
-    "originalPostUrl": "",
-    "announcedAt": "",
-    "holidayDate": "",
+    "isHoliday": true,
+    "announcementText": "",
+    "originalPostUrl": "https://www.facebook.com/278429812621016_1463350982622302",
+    "announcedAt": "Fri, 04 Dec 2026 14:23:30 +0000",
+    "holidayDate": "05/12/2026",
     "hasConfiguredFeed": true,
-    "sourceBadge": "",
-    "metStatus": "Yellow Alert",
-    "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:20.240Z"
+    "sourceBadge": "District Collector Official (FB)",
+    "metStatus": "",
+    "holidayScope": "Full District Holiday",
+    "lastChecked": "2026-12-04T16:10:02.815Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -149,23 +149,23 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:20.323Z"
+    "lastChecked": "2026-12-04T16:10:03.912Z"
   },
   "TSR": {
     "name": "Thrissur",
     "handle": "@ThrissurCollector",
-    "isHoliday": false,
-    "announcementText": "Normal working day",
-    "originalPostUrl": "",
-    "announcedAt": "",
-    "holidayDate": "",
+    "isHoliday": true,
+    "announcementText": "37-ാമത് തൃശ്ശൂർ റവന്യൂ ജില്ലാ കേരള സ്‌കൂൾ കലോത്സവത്തിന് തിരി തെളിഞ്ഞു",
+    "originalPostUrl": "https://www.facebook.com/105782160780355_1484655073848979",
+    "announcedAt": "Thu, 03 Dec 2026 04:48:46 +0000",
+    "holidayDate": "03/12/2026",
     "hasConfiguredFeed": true,
-    "sourceBadge": "",
-    "metStatus": "Yellow Alert",
-    "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:19.907Z"
+    "sourceBadge": "District Collector Official (FB)",
+    "metStatus": "",
+    "holidayScope": "Full District Holiday",
+    "lastChecked": "2026-12-04T16:09:58.403Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -177,22 +177,22 @@
     "holidayDate": "",
     "hasConfiguredFeed": true,
     "sourceBadge": "",
-    "metStatus": "Yellow Alert",
+    "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:20.074Z"
+    "lastChecked": "2026-12-04T16:10:00.586Z"
   },
   "KSG": {
     "name": "Kasaragod",
     "handle": "@CollectorKasaragod",
-    "isHoliday": false,
-    "announcementText": "Normal working day",
-    "originalPostUrl": "",
-    "announcedAt": "",
-    "holidayDate": "",
+    "isHoliday": true,
+    "announcementText": "സംസ്ഥാനത്ത് ചൂട് വർധിക്കുന്ന സാഹചര്യത്തിൽ പൊതുജനങ്ങൾക്കായി സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റി പുറപ്പെടുവിക്കുന്ന ജാഗ്രത നിർദേശങ്ങൾ.",
+    "originalPostUrl": "https://www.facebook.com/362232614156637_1721918445963102",
+    "announcedAt": "Fri, 04 Dec 2026 06:44:24 +0000",
+    "holidayDate": "05/12/2026",
     "hasConfiguredFeed": true,
-    "sourceBadge": "",
-    "metStatus": "Yellow Alert",
-    "holidayScope": "",
-    "lastChecked": "2026-12-04T07:17:20.406Z"
+    "sourceBadge": "District Collector Official (FB)",
+    "metStatus": "",
+    "holidayScope": "Full District Holiday",
+    "lastChecked": "2026-12-04T16:10:05.105Z"
   }
 }
