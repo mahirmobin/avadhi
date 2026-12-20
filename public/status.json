@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.056Z"
+    "lastChecked": "2026-12-20T15:57:11.563Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.149Z"
+    "lastChecked": "2026-12-20T15:57:12.653Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.244Z"
+    "lastChecked": "2026-12-20T15:57:13.781Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.337Z"
+    "lastChecked": "2026-12-20T15:57:14.804Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.430Z"
+    "lastChecked": "2026-12-20T15:57:15.804Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,7 +81,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.525Z"
+    "lastChecked": "2026-12-20T15:57:16.705Z"
   },
   "EKM": {
     "name": "Ernakulam",
@@ -95,7 +95,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.620Z"
+    "lastChecked": "2026-12-20T15:57:17.892Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.805Z"
+    "lastChecked": "2026-12-20T15:57:29.303Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.991Z"
+    "lastChecked": "2026-12-20T15:57:31.626Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:04.084Z"
+    "lastChecked": "2026-12-20T15:57:33.522Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,21 +151,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:04.177Z"
+    "lastChecked": "2026-12-20T15:57:34.558Z"
   },
   "TSR": {
     "name": "Thrissur",
     "handle": "@ThrissurCollector",
-    "isHoliday": false,
-    "announcementText": "Normal working day",
-    "originalPostUrl": "",
-    "announcedAt": "",
-    "holidayDate": "",
+    "isHoliday": true,
+    "announcementText": "പഴുവിൽ ഗോകുലം പബ്ലിക് സ്കൂളിലെ ഇൻവെസ്റ്റിച്ചർ ചടങ്ങിന് പോയപ്പോൾ ഞാൻ കുട്ടികളോട് പഠനത്തിനുള്ള ആവേശത്തോടൊപ്പം തന്നെ, സാമൂഹിക പ്രതിബദ്ധത കാത്തുസൂക്ഷിക്കേണ്ടതിനെപ്പറ്റി കൂടി  പറഞ്ഞിരുന്നു. നമുക്ക് ചുറ്റും നല്ലൊരു വീടില്ലാതെ കഴിയുന്ന ഒരുപാട് പേരുണ്ട്, അവരിൽ ഒരു കുടുംബത്തിനെങ്കിലും നമുക്ക് ഒന്നിച്ച് ഒരു വീട് വെച്ചുകൊടുത്താൽ നന്നായിരിക്കുമെന്ന കാര്യവും സൂചിപ്പിച്ചു. എന്നാൽ ഇത്ര വേഗം നമ്മുടെ കുട്ടികൾ അത് ഏറ്റെടുക്കുമെന്ന് ഒട്ടുമേ പ്രതീക്ഷിച്ചിരുന്നില്ല.",
+    "originalPostUrl": "https://www.facebook.com/105782160780355_1503616695286150",
+    "announcedAt": "Sun, 20 Dec 2026 04:09:05 +0000",
+    "holidayDate": "20/12/2026",
     "hasConfiguredFeed": true,
-    "sourceBadge": "",
+    "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
-    "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.713Z"
+    "holidayScope": "Full District Holiday",
+    "lastChecked": "2026-12-20T15:57:19.101Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,7 +179,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:03.899Z"
+    "lastChecked": "2026-12-20T15:57:30.578Z"
   },
   "KSG": {
     "name": "Kasaragod",
@@ -193,6 +193,6 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T10:59:04.270Z"
+    "lastChecked": "2026-12-20T15:57:35.618Z"
   }
 }
