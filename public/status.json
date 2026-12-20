@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.053Z"
+    "lastChecked": "2026-12-20T10:59:03.056Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.209Z"
+    "lastChecked": "2026-12-20T10:59:03.149Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.368Z"
+    "lastChecked": "2026-12-20T10:59:03.244Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.523Z"
+    "lastChecked": "2026-12-20T10:59:03.337Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.679Z"
+    "lastChecked": "2026-12-20T10:59:03.430Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,7 +81,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.837Z"
+    "lastChecked": "2026-12-20T10:59:03.525Z"
   },
   "EKM": {
     "name": "Ernakulam",
@@ -95,7 +95,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:57.995Z"
+    "lastChecked": "2026-12-20T10:59:03.620Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:58.307Z"
+    "lastChecked": "2026-12-20T10:59:03.805Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:58.620Z"
+    "lastChecked": "2026-12-20T10:59:03.991Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:58.775Z"
+    "lastChecked": "2026-12-20T10:59:04.084Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,7 +151,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:58.930Z"
+    "lastChecked": "2026-12-20T10:59:04.177Z"
   },
   "TSR": {
     "name": "Thrissur",
@@ -165,21 +165,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:58.151Z"
+    "lastChecked": "2026-12-20T10:59:03.713Z"
   },
   "MPM": {
     "name": "Malappuram",
     "handle": "@malappuramcollector",
-    "isHoliday": true,
-    "announcementText": "നമ്മുടെ ജില്ലയ്ക്ക് അഭിമാനകരമായ ഒരു വലിയ മുന്നേറ്റത്തിന് നിലമ്പൂർ വേദിയാകുകയാണ്. കേരള സർക്കാരിന്റെയും ആരോഗ്യ വകുപ്പിന്റെയും അഭിമാന പദ്ധതിയായ 'ഹൃദയരാഗം' പദ്ധതിയുടെ സംസ്ഥാനതല ഉദ്ഘാടനം ഡിസംബർ 22-ന് രാവിലെ 10-ന് നിലമ്പൂർ ചന്തക്കുന്ന് ബസ് സ്റ്റാൻഡ് പരിസരത്ത് വെച്ച് ബഹു. മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ നിർവ്വഹിക്കും. ആരോഗ്യ വകുപ്പ് മന്ത്രി കെ. മുരളീധരൻ, റവന്യൂ വകുപ്പ് മന്ത്രി എ.പി. അനിൽ കുമാർ, പൊതുമരാമത്ത് വകുപ്പ് മന്ത്രി പി.കെ. ബഷീർ, ആര്യാടൻ ഷൗക്കത്ത് എം.എൽ.എ., വിവിധ ഉദ്യോഗസ്ഥർ തുടങ്ങിയവർ ചടങ്ങിൽ പങ്കെടുക്കും.",
-    "originalPostUrl": "https://www.facebook.com/990649497647157_1739239214227526",
-    "announcedAt": "Fri, 18 Dec 2026 08:27:24 +0000",
-    "holidayDate": "19/12/2026",
+    "isHoliday": false,
+    "announcementText": "Normal working day",
+    "originalPostUrl": "",
+    "announcedAt": "",
+    "holidayDate": "",
     "hasConfiguredFeed": true,
-    "sourceBadge": "District Collector Official (FB)",
+    "sourceBadge": "",
     "metStatus": "",
-    "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-20T05:25:58.464Z"
+    "holidayScope": "",
+    "lastChecked": "2026-12-20T10:59:03.899Z"
   },
   "KSG": {
     "name": "Kasaragod",
@@ -193,6 +193,6 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-20T05:25:59.086Z"
+    "lastChecked": "2026-12-20T10:59:04.270Z"
   }
 }
