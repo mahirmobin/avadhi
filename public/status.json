@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:50.867Z"
+    "lastChecked": "2026-12-23T22:10:52.557Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:50.990Z"
+    "lastChecked": "2026-12-23T22:10:53.923Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.114Z"
+    "lastChecked": "2026-12-23T22:10:56.110Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.235Z"
+    "lastChecked": "2026-12-23T22:10:58.305Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.356Z"
+    "lastChecked": "2026-12-23T22:10:59.531Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,21 +81,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.479Z"
+    "lastChecked": "2026-12-23T22:11:01.565Z"
   },
   "EKM": {
     "name": "Ernakulam",
     "handle": "@ernakulamdc",
     "isHoliday": true,
-    "announcementText": "സംസ്ഥാന സ്കൂൾ കലോത്സവത്തിൻ്റെ പന്തൽ കാൽനാട്ടുകർമ്മം ബഹു. പൊതു വിദ്യാഭ്യാസ വകുപ്പ് മന്ത്രി ശ്രീ.എൻ ഷംസുദ്ദീൻ എറണാകുളം മറൈൻഡ്രൈവിൽ നിർവഹിക്കുന്നു",
-    "originalPostUrl": "https://www.facebook.com/233008147097016_1948245520112189",
-    "announcedAt": "Tue, 22 Dec 2026 16:15:23 +0000",
-    "holidayDate": "23/12/2026",
+    "announcementText": "കടൽക്കാഴ്ചയും സംഗീതവും കലാപരിപാടികളും നിറഞ്ഞ അവധി ദിനങ്ങൾ ആസ്വദിക്കാൻ എടവനക്കാട് ഒരുങ്ങിക്കഴിഞ്ഞു. നാടിന്റെ കടലോര സൗന്ദര്യത്തെ വിനോദസഞ്ചാരവുമായി ബന്ധിപ്പിക്കുന്ന ആദ്യ ബീച്ച് ടൂറിസം ഫെസ്റ്റായ 'തീരതാളം 2026' ഇന്ന് (ഡിസംബർ 23) ചാത്തങ്ങാട് ബീച്ചിൽ തുടക്കമാകും. ഒൻപത് ദിവസങ്ങളിലായി വൈവിധ്യമാർന്ന കലാ-സാംസ്കാരിക പരിപാടികളാണ് സന്ദർശകരെ കാത്തിരിക്കുന്നത്.",
+    "originalPostUrl": "https://www.facebook.com/233008147097016_1948956860041055",
+    "announcedAt": "Wed, 23 Dec 2026 07:14:53 +0000",
+    "holidayDate": "24/12/2026",
     "hasConfiguredFeed": true,
     "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
-    "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-23T17:33:51.603Z"
+    "holidayScope": "Including Professional Colleges",
+    "lastChecked": "2026-12-23T22:11:03.961Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.846Z"
+    "lastChecked": "2026-12-23T22:11:07.398Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:52.089Z"
+    "lastChecked": "2026-12-23T22:11:10.519Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:52.209Z"
+    "lastChecked": "2026-12-23T22:11:13.196Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,21 +151,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:52.330Z"
+    "lastChecked": "2026-12-23T22:11:14.293Z"
   },
   "TSR": {
     "name": "Thrissur",
     "handle": "@ThrissurCollector",
-    "isHoliday": false,
-    "announcementText": "Normal working day",
-    "originalPostUrl": "",
-    "announcedAt": "",
-    "holidayDate": "",
+    "isHoliday": true,
+    "announcementText": "‘ഖേലോ കേരളം’ ജില്ലാതല ലോഗോ പ്രകാശനം ചെയ്തു",
+    "originalPostUrl": "https://www.facebook.com/105782160780355_1507192068261946",
+    "announcedAt": "Wed, 23 Dec 2026 12:30:10 +0000",
+    "holidayDate": "24/12/2026",
     "hasConfiguredFeed": true,
-    "sourceBadge": "",
+    "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
-    "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.725Z"
+    "holidayScope": "Full District Holiday",
+    "lastChecked": "2026-12-23T22:11:05.444Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,7 +179,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:51.968Z"
+    "lastChecked": "2026-12-23T22:11:09.284Z"
   },
   "KSG": {
     "name": "Kasaragod",
@@ -193,6 +193,6 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-23T17:33:52.451Z"
+    "lastChecked": "2026-12-23T22:11:16.112Z"
   }
 }
