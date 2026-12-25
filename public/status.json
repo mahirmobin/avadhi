@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:38.923Z"
+    "lastChecked": "2026-12-25T15:54:51.045Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.044Z"
+    "lastChecked": "2026-12-25T15:54:51.176Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.165Z"
+    "lastChecked": "2026-12-25T15:54:51.307Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.285Z"
+    "lastChecked": "2026-12-25T15:54:51.436Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.405Z"
+    "lastChecked": "2026-12-25T15:54:51.565Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,7 +81,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.525Z"
+    "lastChecked": "2026-12-25T15:54:51.695Z"
   },
   "EKM": {
     "name": "Ernakulam",
@@ -95,7 +95,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.645Z"
+    "lastChecked": "2026-12-25T15:54:51.826Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:39.884Z"
+    "lastChecked": "2026-12-25T15:54:52.083Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:40.124Z"
+    "lastChecked": "2026-12-25T15:54:52.341Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:40.244Z"
+    "lastChecked": "2026-12-25T15:54:52.468Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,21 +151,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:40.365Z"
+    "lastChecked": "2026-12-25T15:54:52.598Z"
   },
   "TSR": {
     "name": "Thrissur",
     "handle": "@ThrissurCollector",
-    "isHoliday": true,
-    "announcementText": "‘ഖേലോ കേരളം’ ജില്ലാതല ലോഗോ പ്രകാശനം ചെയ്തു",
-    "originalPostUrl": "https://www.facebook.com/105782160780355_1507192068261946",
-    "announcedAt": "Wed, 23 Dec 2026 12:30:10 +0000",
-    "holidayDate": "24/12/2026",
+    "isHoliday": false,
+    "announcementText": "Normal working day",
+    "originalPostUrl": "",
+    "announcedAt": "",
+    "holidayDate": "",
     "hasConfiguredFeed": true,
-    "sourceBadge": "District Collector Official (FB)",
+    "sourceBadge": "",
     "metStatus": "",
-    "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-25T08:20:39.765Z"
+    "holidayScope": "",
+    "lastChecked": "2026-12-25T15:54:51.954Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,7 +179,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:40.004Z"
+    "lastChecked": "2026-12-25T15:54:52.212Z"
   },
   "KSG": {
     "name": "Kasaragod",
@@ -193,6 +193,6 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-25T08:20:40.484Z"
+    "lastChecked": "2026-12-25T15:54:52.726Z"
   }
 }
