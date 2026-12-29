@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:25.824Z"
+    "lastChecked": "2026-12-29T11:40:30.815Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:25.934Z"
+    "lastChecked": "2026-12-29T11:40:30.916Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.044Z"
+    "lastChecked": "2026-12-29T11:40:31.018Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.152Z"
+    "lastChecked": "2026-12-29T11:40:31.123Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.259Z"
+    "lastChecked": "2026-12-29T11:40:31.226Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,7 +81,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.369Z"
+    "lastChecked": "2026-12-29T11:40:31.328Z"
   },
   "EKM": {
     "name": "Ernakulam",
@@ -95,7 +95,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.479Z"
+    "lastChecked": "2026-12-29T11:40:31.426Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.694Z"
+    "lastChecked": "2026-12-29T11:40:31.621Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.909Z"
+    "lastChecked": "2026-12-29T11:40:31.818Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
     "holidayScope": "Includes Anganwadis",
-    "lastChecked": "2026-12-29T03:42:27.017Z"
+    "lastChecked": "2026-12-29T11:40:31.915Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,7 +151,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:27.126Z"
+    "lastChecked": "2026-12-29T11:40:32.014Z"
   },
   "TSR": {
     "name": "Thrissur",
@@ -165,7 +165,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.587Z"
+    "lastChecked": "2026-12-29T11:40:31.524Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,7 +179,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-29T03:42:26.802Z"
+    "lastChecked": "2026-12-29T11:40:31.721Z"
   },
   "KSG": {
     "name": "Kasaragod",
@@ -193,6 +193,6 @@
     "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
     "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-29T03:42:27.234Z"
+    "lastChecked": "2026-12-29T11:40:32.111Z"
   }
 }
