@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:46.508Z"
+    "lastChecked": "2026-12-30T15:24:10.607Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:46.631Z"
+    "lastChecked": "2026-12-30T15:24:11.873Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:46.755Z"
+    "lastChecked": "2026-12-30T15:24:12.841Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:46.876Z"
+    "lastChecked": "2026-12-30T15:24:14.040Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:46.998Z"
+    "lastChecked": "2026-12-30T15:24:15.140Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,21 +81,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.121Z"
+    "lastChecked": "2026-12-30T15:24:16.255Z"
   },
   "EKM": {
     "name": "Ernakulam",
     "handle": "@ernakulamdc",
-    "isHoliday": false,
-    "announcementText": "Normal working day",
-    "originalPostUrl": "",
-    "announcedAt": "",
-    "holidayDate": "",
+    "isHoliday": true,
+    "announcementText": "65-ാമത് സംസ്ഥാന സ്കൂൾ കലോത്സവത്തിൻ്റെ മുന്നൊരുക്കങ്ങൾ വിലയിരുത്താൻ അവലോകന യോഗം ചേർന്നു. ബഹു.ഉന്നത വിദ്യാഭ്യാസ വകുപ്പ് മന്ത്രി ശ്രീ.റോജി എം ജോണിൻ്റെ നേതൃത്വത്തിൽ കളക്ടറേറ്റ് കോൺഫറൻസ് ഹാളിൽ ചേർന്ന യോഗത്തിൽ വിവിധ കമ്മിറ്റികളുടെയും വകുപ്പുകളുടെയും പ്രവർത്തനങ്ങളും ചർച്ച ചെയ്തു.",
+    "originalPostUrl": "https://www.facebook.com/233008147097016_1956845522585522",
+    "announcedAt": "Tue, 29 Dec 2026 17:02:43 +0000",
+    "holidayDate": "30/12/2026",
     "hasConfiguredFeed": true,
-    "sourceBadge": "",
+    "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
-    "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.244Z"
+    "holidayScope": "Full District Holiday",
+    "lastChecked": "2026-12-30T15:24:17.438Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.487Z"
+    "lastChecked": "2026-12-30T15:24:19.926Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.731Z"
+    "lastChecked": "2026-12-30T15:24:22.538Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.853Z"
+    "lastChecked": "2026-12-30T15:24:24.307Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,7 +151,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.974Z"
+    "lastChecked": "2026-12-30T15:24:25.918Z"
   },
   "TSR": {
     "name": "Thrissur",
@@ -165,7 +165,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.366Z"
+    "lastChecked": "2026-12-30T15:24:18.807Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,20 +179,20 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-30T07:17:47.610Z"
+    "lastChecked": "2026-12-30T15:24:21.349Z"
   },
   "KSG": {
     "name": "Kasaragod",
     "handle": "@CollectorKasaragod",
     "isHoliday": true,
-    "announcementText": "പൊതു വിദ്യാഭ്യാസ വകുപ്പ് അറുപത്തിയഞ്ചാമത് സംസ്ഥാന സ്കൂൾ കലോത്സവം ശോഭയാത്ര പര്യടനത്തിനായി കാസർകോടെത്തിച്ച സ്വർണക്കപ്പ്  ജില്ലാ കലക്ടർ ശ്രീധന്യാ സുരേഷ് ഐ എ എസ് ഏറ്റുവാങ്ങി. ജില്ലാ ട്രഷറിയിൽ സൂക്ഷിക്കുന്നതിനായി ട്രഷറി ഓഫീസർക്ക് കൈമാറി.ജില്ലയിൽ സ്വർണക്കപ്പിന് രണ്ടു വിദ്യാലയങ്ങളിൽ   സ്വീകരണം നൽകും",
-    "originalPostUrl": "https://www.facebook.com/362232614156637_1748433583311588",
-    "announcedAt": "Mon, 28 Dec 2026 09:50:10 +0000",
-    "holidayDate": "29/12/2026",
+    "announcementText": "പൊതു വിദ്യാഭ്യാസ വകുപ്പ് അറുപത്തിയഞ്ചാമത് സംസ്ഥാന സ്കൂൾ കലോത്സവം സ്വർണ്ണക്കപ്പ് ഘോഷയാത്ര  ജില്ലയിൽ നിന്ന് ആരംഭിച്ചു കാസർകോടെത്തിച്ച സ്വർണക്കപ്പ്  ജില്ലാ കലക്ടർ ശ്രീധന്യാ സുരേഷ് ഐ എ എസ് ഏറ്റുവാങ്ങി. .ജില്ലയിൽ സ്വർണക്കപ്പിന് രണ്ടു വിദ്യാലയങ്ങളിൽ   സ്വീകരണം നൽകി",
+    "originalPostUrl": "https://www.facebook.com/362232614156637_1749521383202808",
+    "announcedAt": "Tue, 29 Dec 2026 10:35:38 +0000",
+    "holidayDate": "30/12/2026",
     "hasConfiguredFeed": true,
     "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
     "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-30T07:17:48.096Z"
+    "lastChecked": "2026-12-30T15:24:27.157Z"
   }
 }
