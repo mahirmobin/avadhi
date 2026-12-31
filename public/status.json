@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:01.960Z"
+    "lastChecked": "2026-12-31T16:54:59.644Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:02.111Z"
+    "lastChecked": "2026-12-31T16:55:00.910Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:02.263Z"
+    "lastChecked": "2026-12-31T16:55:01.977Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:02.413Z"
+    "lastChecked": "2026-12-31T16:55:03.086Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:02.562Z"
+    "lastChecked": "2026-12-31T16:55:04.279Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,7 +81,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:02.713Z"
+    "lastChecked": "2026-12-31T16:55:06.491Z"
   },
   "EKM": {
     "name": "Ernakulam",
@@ -95,7 +95,7 @@
     "sourceBadge": "District Collector Official (FB)",
     "metStatus": "",
     "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-31T08:48:02.865Z"
+    "lastChecked": "2026-12-31T16:55:07.464Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:03.164Z"
+    "lastChecked": "2026-12-31T16:55:09.702Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:03.464Z"
+    "lastChecked": "2026-12-31T16:55:11.847Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:03.613Z"
+    "lastChecked": "2026-12-31T16:55:13.294Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,7 +151,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:03.764Z"
+    "lastChecked": "2026-12-31T16:55:14.448Z"
   },
   "TSR": {
     "name": "Thrissur",
@@ -165,7 +165,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:03.015Z"
+    "lastChecked": "2026-12-31T16:55:08.705Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,20 +179,20 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T08:48:03.314Z"
+    "lastChecked": "2026-12-31T16:55:10.823Z"
   },
   "KSG": {
     "name": "Kasaragod",
     "handle": "@CollectorKasaragod",
-    "isHoliday": true,
-    "announcementText": "പൊതു വിദ്യാഭ്യാസ വകുപ്പ് അറുപത്തിയഞ്ചാമത് സംസ്ഥാന സ്കൂൾ കലോത്സവം സ്വർണ്ണക്കപ്പ് ഘോഷയാത്ര  ജില്ലയിൽ നിന്ന് ആരംഭിച്ചു കാസർകോടെത്തിച്ച സ്വർണക്കപ്പ്  ജില്ലാ കലക്ടർ ശ്രീധന്യാ സുരേഷ് ഐ എ എസ് ഏറ്റുവാങ്ങി. .ജില്ലയിൽ സ്വർണക്കപ്പിന് രണ്ടു വിദ്യാലയങ്ങളിൽ   സ്വീകരണം നൽകി",
-    "originalPostUrl": "https://www.facebook.com/362232614156637_1749521383202808",
-    "announcedAt": "Tue, 29 Dec 2026 10:35:38 +0000",
-    "holidayDate": "30/12/2026",
+    "isHoliday": false,
+    "announcementText": "Normal working day",
+    "originalPostUrl": "",
+    "announcedAt": "",
+    "holidayDate": "",
     "hasConfiguredFeed": true,
-    "sourceBadge": "District Collector Official (FB)",
+    "sourceBadge": "",
     "metStatus": "",
-    "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-31T08:48:03.914Z"
+    "holidayScope": "",
+    "lastChecked": "2026-12-31T16:55:15.458Z"
   }
 }
