@@ -11,7 +11,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:54:59.644Z"
+    "lastChecked": "2026-12-31T22:26:55.454Z"
   },
   "KLM": {
     "name": "Kollam",
@@ -25,7 +25,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:00.910Z"
+    "lastChecked": "2026-12-31T22:26:55.577Z"
   },
   "PTA": {
     "name": "Pathanamthitta",
@@ -39,7 +39,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:01.977Z"
+    "lastChecked": "2026-12-31T22:26:55.700Z"
   },
   "ALP": {
     "name": "Alappuzha",
@@ -53,7 +53,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:03.086Z"
+    "lastChecked": "2026-12-31T22:26:55.822Z"
   },
   "KTM": {
     "name": "Kottayam",
@@ -67,7 +67,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:04.279Z"
+    "lastChecked": "2026-12-31T22:26:55.944Z"
   },
   "IDK": {
     "name": "Idukki",
@@ -81,21 +81,21 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:06.491Z"
+    "lastChecked": "2026-12-31T22:26:56.067Z"
   },
   "EKM": {
     "name": "Ernakulam",
     "handle": "@ernakulamdc",
-    "isHoliday": true,
-    "announcementText": "65-ാമത് സംസ്ഥാന സ്കൂൾ കലോത്സവത്തിൻ്റെ മുന്നൊരുക്കങ്ങൾ വിലയിരുത്താൻ അവലോകന യോഗം ചേർന്നു. ബഹു.ഉന്നത വിദ്യാഭ്യാസ വകുപ്പ് മന്ത്രി ശ്രീ.റോജി എം ജോണിൻ്റെ നേതൃത്വത്തിൽ കളക്ടറേറ്റ് കോൺഫറൻസ് ഹാളിൽ ചേർന്ന യോഗത്തിൽ വിവിധ കമ്മിറ്റികളുടെയും വകുപ്പുകളുടെയും പ്രവർത്തനങ്ങളും ചർച്ച ചെയ്തു.",
-    "originalPostUrl": "https://www.facebook.com/233008147097016_1956845522585522",
-    "announcedAt": "Tue, 29 Dec 2026 17:02:43 +0000",
-    "holidayDate": "30/12/2026",
+    "isHoliday": false,
+    "announcementText": "Normal working day",
+    "originalPostUrl": "",
+    "announcedAt": "",
+    "holidayDate": "",
     "hasConfiguredFeed": true,
-    "sourceBadge": "District Collector Official (FB)",
+    "sourceBadge": "",
     "metStatus": "",
-    "holidayScope": "Full District Holiday",
-    "lastChecked": "2026-12-31T16:55:07.464Z"
+    "holidayScope": "",
+    "lastChecked": "2026-12-31T22:26:56.190Z"
   },
   "PKD": {
     "name": "Palakkad",
@@ -109,7 +109,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:09.702Z"
+    "lastChecked": "2026-12-31T22:26:56.434Z"
   },
   "KKD": {
     "name": "Kozhikode",
@@ -123,7 +123,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:11.847Z"
+    "lastChecked": "2026-12-31T22:26:56.677Z"
   },
   "WYD": {
     "name": "Wayanad",
@@ -137,7 +137,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:13.294Z"
+    "lastChecked": "2026-12-31T22:26:56.799Z"
   },
   "KNR": {
     "name": "Kannur",
@@ -151,7 +151,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:14.448Z"
+    "lastChecked": "2026-12-31T22:26:56.921Z"
   },
   "TSR": {
     "name": "Thrissur",
@@ -165,7 +165,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:08.705Z"
+    "lastChecked": "2026-12-31T22:26:56.312Z"
   },
   "MPM": {
     "name": "Malappuram",
@@ -179,7 +179,7 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:10.823Z"
+    "lastChecked": "2026-12-31T22:26:56.556Z"
   },
   "KSG": {
     "name": "Kasaragod",
@@ -193,6 +193,6 @@
     "sourceBadge": "",
     "metStatus": "",
     "holidayScope": "",
-    "lastChecked": "2026-12-31T16:55:15.458Z"
+    "lastChecked": "2026-12-31T22:26:57.043Z"
   }
 }
